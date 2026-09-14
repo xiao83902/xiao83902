@@ -79,58 +79,6 @@
   ],
   "rewrites": [
     {
-      "source": "/pcc/manifest.webmanifest",
-      "destination": "/pcc-static/manifest.webmanifest"
-    },
-    {
-      "source": "/pcc/sw.js",
-      "destination": "/pcc-static/sw.js"
-    },
-    {
-      "source": "/pcc/pcc-overrides.css",
-      "destination": "/pcc-static/pcc-overrides.css"
-    },
-    {
-      "source": "/pcc/pcc-enhancements.js",
-      "destination": "/pcc-static/pcc-enhancements.js"
-    },
-    {
-      "source": "/pcc/pcc-history.js",
-      "destination": "/pcc-static/pcc-history.js"
-    },
-    {
-      "source": "/pcc/history.html",
-      "destination": "/pcc-static/history.html"
-    },
-    {
-      "source": "/pcc/view.html",
-      "destination": "/pcc-static/view.html"
-    },
-    {
-      "source": "/pcc/pcc-view.js",
-      "destination": "/pcc-static/pcc-view.js"
-    },
-    {
-      "source": "/pcc/icon.svg",
-      "destination": "/pcc-static/icon.svg"
-    },
-    {
-      "source": "/pcc/favicon.png",
-      "destination": "/pcc-static/favicon.png"
-    },
-    {
-      "source": "/pcc/apple-touch-icon.png",
-      "destination": "/pcc-static/apple-touch-icon.png"
-    },
-    {
-      "source": "/pcc/icon-192.png",
-      "destination": "/pcc-static/icon-192.png"
-    },
-    {
-      "source": "/pcc/icon-512.png",
-      "destination": "/pcc-static/icon-512.png"
-    },
-    {
       "source": "/pcc/api/:path*",
       "destination": "/api/pcc-proxy?path=/api/:path*"
     },
